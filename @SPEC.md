@@ -1,1 +1,1 @@
-
+I want to have a continuously updating overview of all tweets on X that I have bookmarked organized by topic. The categories are automatically determined from the content of the tweet. New tweets appearing in my timeline are immediately added to the overview. Each topic will have a continuously updating summary, while previous versions of the summary remain accessible.
